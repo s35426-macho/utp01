@@ -1,5 +1,7 @@
 //dodac pozostale klasy
 
+//ok dodam adder a inna osoba doda substractor
+
 public class Main {
     public static void main(String[] args) {
         Adder adder = new Adder();
